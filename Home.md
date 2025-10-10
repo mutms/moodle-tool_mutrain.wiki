@@ -1,8 +1,3 @@
-Training plugin is designed to allow teachers to assign training values
-to courses and other entities via Training value custom fields.
+The Training plugin enables educators to assign training values to courses and programs using Training value custom fields.
 
-Programs completion may be set up to depend on training points users obtain
-by completing courses and other activities.
-
-In the future other plugins such as Personal development plans will be using training points.
-
+Program completion criteria can be configured to depend on the accumulation of training points, which users earn by completing courses or other programs.
