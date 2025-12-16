@@ -1,4 +1,4 @@
-Training plugins, programs and other related plugins may be installed directly from Moodle™ plugins database.
+Training credits, programs and other related plugins may be installed directly from Moodle™ plugins database.
 
 ## Installation from Moodle™ plugins database
 
